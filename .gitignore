@@ -22,3 +22,6 @@ Listings/
 *.lnp
 *.bak
 *.uvguix.*
+
+# 桌面原始嵌套文件夹（已整理到 docs/）
+需求规格说明书_V0.1.docx/
