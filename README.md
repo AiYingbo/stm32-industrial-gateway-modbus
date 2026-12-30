@@ -14,8 +14,15 @@ RS485 / Modbus RTU 主从架构。
 
 | 文件 | 说明 |
 |------|------|
-| [docs/需求规格说明书_V1.0.docx](docs/需求规格说明书_V1.0.docx) | 需求规格及概要设计 |
+| [docs/requirements-spec-v1.0.md](docs/requirements-spec-v1.0.md) | 需求规格及概要设计（Markdown） |
+| [docs/requirements-spec-v1.0.docx](docs/requirements-spec-v1.0.docx) | 需求规格及概要设计（Word） |
 
 ## 说明
 
-本仓库目前仅包含需求文档，后续代码与资料将持续补充。
+本仓库目前以需求文档为主，后续代码与资料将持续补充。
+
+## 克隆与使用
+
+```bash
+git clone https://github.com/AiYingbo/stm32-industrial-gateway-modbus.git
+```
