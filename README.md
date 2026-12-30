@@ -15,7 +15,7 @@ RS485 / Modbus RTU 主从架构。
 | 文件 | 说明 |
 |------|------|
 | [docs/requirements-spec-v1.0.md](docs/requirements-spec-v1.0.md) | 需求规格及概要设计（Markdown） |
-| [docs/requirements-spec-v1.0.docx](docs/requirements-spec-v1.0.docx) | 原 Word 版（如已上传） |
+| [docs/requirements-spec-v1.0.docx](docs/requirements-spec-v1.0.docx) | 原 Word 版 |
 
 ## 说明
 
