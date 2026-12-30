@@ -1,0 +1,24 @@
+﻿# OS
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Keil / build (future)
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lnp
+*.bak
+*.uvguix.*
